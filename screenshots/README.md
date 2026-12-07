@@ -1,17 +1,19 @@
 # Screenshots
 
-### підсумок тестів
+### Test suite run
 
-![підсумок тестів](01_tests.png)
+![Test suite run](01_tests.png)
 
-### дашборд: перший екран
+### Admin console: store metrics and license pool stock
 
-![дашборд: перший екран](02_dash1_overview.png)
+![Admin console: store metrics and license pool stock](02_dash1_overview.png)
 
-### дашборд: уся сторінка
+### Admin console: full page with sidebar controls
 
-![дашборд: уся сторінка](02_dash1_overview_full.png)
+The sidebar shows the form for adding a key to a product's pool and the purchase simulator, which stays disabled outside sandbox mode.
 
-### довідка CLI
+![Admin console: full page with sidebar controls](02_dash1_overview_full.png)
 
-![довідка CLI](04_cli_1.png)
+### CLI help
+
+![CLI help](04_cli_1.png)
