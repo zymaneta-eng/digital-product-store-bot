@@ -1,19 +1,17 @@
 # Screenshots
 
-### Test suite run
+### Automated Test Suite Summary (`pytest -q`)
 
-![Test suite run](01_tests.png)
+![Automated test suite output: 22 pytest checks passing in 1.91s](01_tests.png)
 
-### Admin console: store metrics and license pool stock
+### Streamlit Admin Console: Overview (KPIs, Catalog & License Pool Stock)
 
-![Admin console: store metrics and license pool stock](02_dash1_overview.png)
+![Streamlit admin console overview showing store KPI metrics, 7 unclaimed license keys across 3 SKUs, and sidebar replenishment form](02_dash1_overview.png)
 
-### Admin console: full page with sidebar controls
+### Streamlit Admin Console: Full Page & Live-Mode Sidebar Controls
 
-The sidebar shows the form for adding a key to a product's pool and the purchase simulator, which stays disabled outside sandbox mode.
+![Streamlit admin console full page showing demo store seeder, license key replenishment form, and sandbox-locked purchase simulator](02_dash1_overview_full.png)
 
-![Admin console: full page with sidebar controls](02_dash1_overview_full.png)
+### CLI Help & Available Options (`--help`)
 
-### CLI help
-
-![CLI help](04_cli_1.png)
+![CLI help output listing --db, --demo, --out-csv, and --out-json](04_cli_1.png)
